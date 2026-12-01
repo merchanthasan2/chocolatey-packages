@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
   <metadata>
     <id>netspeedboss</id>
-    <version>1.4.0</version>
+    <version>1.4.1</version>
     <packageSourceUrl>https://github.com/merchanthasan2/chocolatey-packages/tree/main/netspeedboss</packageSourceUrl>
     <owners>merchanthasan2</owners>
     <title>NetSpeed Boss</title>
@@ -26,7 +26,7 @@
 - **Displays tab** with native Win32 DDC/CI hardware Brightness/Contrast sliders, Refresh Rate (Hz), and Input Source switching across external and laptop monitors
 - **Apps, Ports &amp; Firewall** with ETW per-app traffic, first-time app alerts, 1-click Windows Firewall block/unblock, and Listening Ports killer
 - **Data usage &amp; per-Wi-Fi SSID caps** with click-a-date app breakdown and Excel-ready CSV exports</description>
-    <releaseNotes>https://github.com/merchanthasan2/NetSpeedBoss/releases/tag/v1.4.0</releaseNotes>
+    <releaseNotes>https://github.com/merchanthasan2/NetSpeedBoss/releases/tag/v1.4.1</releaseNotes>
   </metadata>
   <files>
     <file src="tools\**" target="tools" />
