@@ -1,0 +1,6 @@
+﻿VERIFICATION
+Verification is intended to assist the Chocolatey moderators and community in verifying that this package's contents are trustworthy.
+
+The installer executable downloaded by this package is hosted on the official GitHub Releases page for PatchMate:
+URL    : https://github.com/merchanthasan2/AudoChocolatey/releases/download/v3.2.0/PatchMate-Setup-3.2.0-x64.exe
+SHA256 : 75F8F7E03D0FFDC5EC9DC41038AA896CE21BA23EAEE05E1F1D50AE1F3EB91F90
