@@ -1,0 +1,6 @@
+﻿VERIFICATION
+Verification is intended to assist the Chocolatey moderators and community in verifying that this package's contents are trustworthy.
+
+The installer executable downloaded by this package is hosted on the official GitHub Releases page for DeskVerve:
+URL    : https://github.com/merchanthasan2/AudoChocolatey/releases/download/v3.1.0/DeskVerve-Setup-3.1.0-x64.exe
+SHA256 : 350709B75C946CB7F1A9769B852B1B21F0F8C8EB525E15424BC737DB273E6D44
