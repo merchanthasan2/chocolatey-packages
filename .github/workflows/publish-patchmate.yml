@@ -9,7 +9,7 @@ on:
         default: true
   push:
     branches: [main]
-    paths: ['patchmate/**']
+    paths: ['patchmate/**', '.github/workflows/publish-patchmate.yml']
 
 jobs:
   chocolatey:
@@ -23,7 +23,7 @@ jobs:
         shell: pwsh
         run: |
           New-Item -ItemType Directory -Force out | Out-Null
-          choco Pack patchmate/deskverve.nuspec --output-directory out
+          choco pack patchmate/patchmate.nuspec --output-directory out
           Get-ChildItem out
 
       - name: Test install and uninstall locally on runner
@@ -45,4 +45,3 @@ jobs:
         run: |
           $pkg = Get-ChildItem out/*.nupkg | Select-Object -First 1
           choco push $pkg.FullName --source https://push.chocolatey.org/ --api-key $env:CHOCOLATEY_API_KEY
-
