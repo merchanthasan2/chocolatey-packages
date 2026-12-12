@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
   <metadata>
     <id>netspeedboss</id>
-    <version>1.4.1</version>
+    <version>1.4.2</version>
     <packageSourceUrl>https://github.com/merchanthasan2/chocolatey-packages/tree/main/netspeedboss</packageSourceUrl>
     <owners>merchanthasan2</owners>
     <title>NetSpeed Boss</title>
@@ -22,11 +22,11 @@
 ### Features
 - **Taskbar speed meter** auto-positioned in open space near the Windows 11 Weather bar (or freely draggable), dark/light adaptive, defaulting to bits (Mbps/Kbps) or bytes
 - **Network Lab tab** with multi-stream Speedtest + history, **Bufferbloat &amp; Lag Doctor** (Grade A+ to F), **DNS benchmark**, **Wireless (Wi-Fi)** card + **Channel Congestion Analyzer**, **ISP Uptime &amp; Outage SLA logger**, and **LAN/ARP IP Scanner** with Trusted Device Watchdog &amp; Wake-on-LAN
-- **Gaming HUD v2** with Card &amp; Horizontal Top-Strip modes, background-only transparency, 1% Low FPS, NVIDIA NVML + AMD ADL sensors, VRAM, RAG thresholds, and global hotkeys (`Ctrl+Shift+H/L/M`)
+- **Gaming HUD v2** with 4 selectable layouts (Narrow Bento + 2-ring GPU/MEM Flame-Trail Dial, Right-Corner Dial Strip, Minimal Single-Line Strip, Wide Split), pure DXGI ETW FPS + 1% Low FPS, NVIDIA NVML + AMD ADL + ACPI/WMI fan/temp sensors, VRAM, RAG thresholds, and configurable `Alt+G` &amp; `Ctrl+Shift+H/L/M` hotkeys
 - **Displays tab** with native Win32 DDC/CI hardware Brightness/Contrast sliders, Refresh Rate (Hz), and Input Source switching across external and laptop monitors
 - **Apps, Ports &amp; Firewall** with ETW per-app traffic, first-time app alerts, 1-click Windows Firewall block/unblock, and Listening Ports killer
 - **Data usage &amp; per-Wi-Fi SSID caps** with click-a-date app breakdown and Excel-ready CSV exports</description>
-    <releaseNotes>https://github.com/merchanthasan2/NetSpeedBoss/releases/tag/v1.4.1</releaseNotes>
+    <releaseNotes>https://github.com/merchanthasan2/NetSpeedBoss/releases/tag/v1.4.2</releaseNotes>
   </metadata>
   <files>
     <file src="tools\**" target="tools" />
